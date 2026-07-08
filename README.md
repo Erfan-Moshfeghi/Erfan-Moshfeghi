@@ -5,7 +5,7 @@ Python | Machine Learning | Computer Vision | NLP/RAG | Networking | Cybersecuri
 
 I am building a practical technical portfolio for internship opportunities in AI, software development, networking, and cybersecurity.
 
-My current portfolio is strongest in AI and machine learning, with projects in medical risk prediction, computer vision, and document question answering.  
+My current portfolio is strongest in AI and machine learning, with projects in medical risk prediction, computer vision, document question answering, and e-commerce review intelligence.  
 I am also expanding my skills in computer networks and cybersecurity to build a broader foundation for future research and industry work.
 
 ---
@@ -27,6 +27,7 @@ I am also expanding my skills in computer networks and cybersecurity to build a 
 | [Medical Risk Prediction ML](https://github.com/Erfan-Moshfeghi/medical-risk-prediction-ml) | Machine Learning | Predicts medical risk using classic ML models, evaluation metrics, and a Streamlit app. |
 | [Real-Time Driver Drowsiness Detection](https://github.com/Erfan-Moshfeghi/real-time-driver-drowsiness-detection) | Computer Vision | Detects driver drowsiness in real time using OpenCV, MediaPipe face landmarks, EAR, and webcam/video input. |
 | [PDF Question Answering RAG Chatbot](https://github.com/Erfan-Moshfeghi/pdf-question-answering-rag-chatbot) | NLP / RAG | A source-grounded PDF question answering chatbot using Streamlit, semantic embeddings, vector retrieval, and no-answer handling. |
+| [Product Review Insight Analyzer](https://github.com/Erfan-Moshfeghi/product-review-insight-analyzer) | NLP / E-commerce Analytics | An AI-powered product review analysis dashboard using FastAPI, Streamlit, sentiment analysis, rating insights, buyer summaries, and positive/negative feature tags. |
 
 ---
 
@@ -55,7 +56,7 @@ Planned portfolio direction:
 **Programming:** Python, basic SQL  
 **AI / Machine Learning:** scikit-learn, pandas, NumPy, matplotlib  
 **Computer Vision:** OpenCV, MediaPipe  
-**NLP / RAG:** Sentence Transformers, TF-IDF, vector search, PDF processing  
+**NLP / RAG:** Sentence Transformers, TF-IDF, vector search, PDF processing, sentiment analysis, review analytics  
 **Web Apps & Tools:** Streamlit, pytest, Git, GitHub, VS Code  
 **Currently Learning:** Linux, networking fundamentals, cybersecurity basics
 
